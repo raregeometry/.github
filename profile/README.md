@@ -15,13 +15,14 @@
 
 ## Products
 
-| Kit | What it does | Status |
+| Product | What it does | Status |
 |---|---|---|
-| **[All In One Prefab Builder Kit](https://raregeometry.github.io/prefab-builder/)** | Turn any pack of prefabs into a world-building kit: snap, draw roads, scatter, fence, dress streets, settle with physics and check your scene, all from one window. [Asset Store](https://assetstore.unity.com/packages/slug/411146) · [Docs](https://raregeometry.github.io/prefab-builder/docs/) | Available, version 1.0 |
-| **[All In One Interaction Kit](https://raregeometry.github.io/interaction-kit/)** | Doors, drawers, switches, pickups and inspectable objects from your own prefabs, single-player and multiplayer. | Coming soon |
-| **[All In One Save Kit](https://raregeometry.github.io/save-kit/)** | Save and restore player progress, world objects and settings with slots, autosaves, a save menu, backups and recovery. | In development |
-| **All In One Game Settings & Menu Kit** | Ready-made title, main, settings, pause and loading screens for Unity games. | In development |
-| **All In One Runtime Building Kit** | Lets players build bases and place furniture, with a few-minute setup for your own models. | In development |
+| **[Snapbuild](https://raregeometry.github.io/snapbuild/)** | Build whole worlds from the prefabs you already own: snap, paint, draw roads that join themselves, dress streets and drag out whole buildings. [Asset Store](https://assetstore.unity.com/packages/tools/level-design/snapbuild-prefab-world-builder-411146) · [Docs](https://raregeometry.github.io/snapbuild/docs/) | On the Asset Store, version 2.0.0 |
+| **[Shipready](https://raregeometry.github.io/shipready/)** | Menus, settings, saves, tutorials and playtest tools in one connected package. [Asset Store](https://assetstore.unity.com/packages/templates/systems/shipready-menus-settings-saves-and-playtest-tools-428550) · [Docs](https://raregeometry.github.io/shipready/docs/) | On the Asset Store, version 1.0.0 |
+| **[Bearing](https://raregeometry.github.io/bearing/)** | Compass, minimap, world markers and a full-screen map built from your level. [Docs](https://raregeometry.github.io/bearing/docs/) | Coming soon |
+| **[Interactra](https://raregeometry.github.io/interactra/)** | Make anything interactive, then let players build: doors, switches, keys, elevators, and runtime building with wiring. [Docs](https://raregeometry.github.io/interactra/docs/) | Coming soon |
+| **[Responsive FX](https://raregeometry.github.io/responsive-fx/)** | Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bullet marks and physics impacts. [Docs](https://raregeometry.github.io/responsive-fx/docs/) | Coming soon |
+| **[Photoworthy](https://raregeometry.github.io/photoworthy/)** | Photo mode and photography gameplay: the camera knows what is in every photo and scores it. [Docs](https://raregeometry.github.io/photoworthy/docs/) | Coming soon |
 
 ## What every kit promises
 
