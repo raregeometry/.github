@@ -34,4 +34,4 @@
 
 ---
 
-<sub>Rare Geometry (formerly Romano Assets) is an independent Unity tools studio run by [Mark Romano](https://github.com/marklromano). The kits are commercial, so their source is private; buyers get the full C# source with the package.</sub>
+<sub>Rare Geometry is an independent Unity tools studio run by [Mark Romano](https://github.com/marklromano). The kits are commercial, so their source is private; buyers get the full C# source with the package.</sub>
